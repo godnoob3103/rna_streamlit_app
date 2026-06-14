@@ -120,7 +120,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # App directories and model paths
-APP_DIR = Path("/mnt/c/Users/User/OneDrive/Documents/GitHub/rna_streamlit_app")
+APP_DIR = Path(__file__).resolve().parent
 MODEL_PATH = APP_DIR / "model" / "svm_3exon_model.joblib"
 DEMO_DATA_PATH = APP_DIR / "model" / "demo_data.csv"
 DEFAULT_REF_DIR = "/home/tonkhao/reference"
