@@ -204,7 +204,7 @@ with st.sidebar:
     
     mode = st.radio(
         "Select Operation Mode:",
-        ["Analyze FASTQ File", "Demo Dataset Explorer"]
+        ["Demo Dataset Explorer", "Analyze FASTQ File"]
     )
     
     st.markdown("---")
