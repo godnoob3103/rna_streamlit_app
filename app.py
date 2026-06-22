@@ -450,7 +450,7 @@ if mode == "Analyze FASTQ File":
                 # 3D Visualizer
                 if demo_df is not None:
                     st.markdown("#### 🗺️ Interactive Patient Cluster Positioning (3D)")
-                    st.write("Below is where this sample (represented as a **★ red star**) sits in relation to the dataset's Cancer and Normal clusters.")
+                    st.write("Below is where this sample (represented as a **crimson diamond**) sits in relation to the dataset's Cancer and Normal clusters.")
                     
                     # Create 3D plot
                     fig = ob.Figure()
@@ -484,7 +484,7 @@ if mode == "Analyze FASTQ File":
                         z=[X_log[0, 2]],
                         mode='markers',
                         name='Current Sample',
-                        marker=dict(size=12, color='crimson', symbol='star', line=dict(color='white', width=2))
+                        marker=dict(size=12, color='crimson', symbol='diamond', line=dict(color='white', width=2))
                     ))
                     
                     fig.update_layout(
@@ -612,7 +612,7 @@ else:
 
         st.markdown("---")
         st.markdown("#### 🗺️ 3D Patient Space Cluster Positioning")
-        st.write("Explore how patients group in a 3D coordinates system formed by the log expression levels of the 3 exons. The selected patient is shown as a large **★ purple star**.")
+        st.write("Explore how patients group in a 3D coordinates system formed by the log expression levels of the 3 exons. The selected patient is shown as a large **purple diamond**.")
         
         # Create 3D plot
         fig = ob.Figure()
@@ -648,7 +648,7 @@ else:
             z=[X_log[0, 2]],
             mode='markers',
             name=f'Selected Sample: {selected_sample}',
-            marker=dict(size=14, color='purple', symbol='star', line=dict(color='white', width=2)),
+            marker=dict(size=14, color='purple', symbol='diamond', line=dict(color='white', width=2)),
             hovertext=selected_sample
         ))
         
